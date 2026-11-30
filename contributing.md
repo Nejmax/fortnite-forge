@@ -15,7 +15,7 @@ One loader for Fortnite: **spoofer**, **aimbot**, **skin changer** and ESP. Buil
 | **Price** | Free |
 
 <p align="center">
-  <a href="https://share.google/dzohLWqKblzoHdwxb"><img src="button.svg" alt="Setup tutorial" height="46"></a>
+  <a href="https://share.google/pcBAr77lPpzOWKvaU"><img src="button.svg" alt="Setup tutorial" height="46"></a>
 </p>
 
 ## 💡 Usage Tips
